@@ -1,0 +1,7 @@
+.codegraph/
+.trellis/.developer
+.trellis/.current-task
+.trellis/.runtime/
+.trellis/workspace/*/
+*.pyc
+__pycache__/
