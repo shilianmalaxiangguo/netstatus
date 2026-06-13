@@ -1,7 +1,11 @@
 .codegraph/
+.learnings/
 .trellis/.developer
 .trellis/.current-task
 .trellis/.runtime/
 .trellis/workspace/*/
 *.pyc
 __pycache__/
+node_modules/
+dist/
+src-tauri/target/
